@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F7F5FB;
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    background-color: #FCFCFC;
+    padding: 1rem 2rem 1rem 2rem;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 3rem;
+    color: #343D68;
+}
+h1{
+    color: #343D68;
+    font-weight: 500;
+    padding-bottom: 1rem;
+}
+.bruna{
+    font-weight: 700;
+}
+.apresentacao{
+    padding: 5rem 1rem 5rem 5rem;
+    display: flex;
+}
+.sonics{
+width: 1rem;
+}
+.apre-pa{
+    font-size: 0.8rem;
+    color: #373636;
+}
+.saiba{
+border: 0.6rem solid #343D68;
+background-color: #343D68;
+color: #F7F5FB;
+border-radius: 0.5rem;
+margin: 1rem 1rem 1rem 0rem;
+cursor: pointer;
+}
+.saiba:hover{
+    border: 0.6rem solid #2a3152;
+background-color: #2a3152;
+color: #F7F5FB;
+border-radius: 0.5rem;
+margin: 1rem 1rem 1rem 0rem;
+}
+.sonics img{
+    height: 20rem;
+}
+.apre-text{
+    padding-top: 3rem;
+    padding-right: 6rem;
+}
+.eles{
+    display: flex;
+    gap: 3rem;
+}
+.eles img{
+    width: 4rem;
+}
+.titu{
+    font-weight: normal;
+    color: #343D68;
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 4rem;
+}
+
+.shadow{
+    font-size: 0.7rem;
+    padding-top: 0.2rem;
+    padding-left: 0.5rem;
+}
+.umlado{
+    padding: 1rem 10rem 1rem 4rem;
+}
+.opa{
+display: flex;
+}
+.conheca{
+    font-size: 0.9rem;
+    color: #5e5e5e;
+    font-weight: 400;
+}
+.nomes{
+    display: flex;
+    gap: 5rem;
+    font-size: 0.8rem;
+    padding-top: 0.8rem;
+}
+.cartaz img{
+    width: 12rem;
+    margin-left: 21rem;
+}
+.mapas{
+    background-color: #343D68;
+    color: #F7F5FB;
+}
+.mapas h2{
+    font-weight: normal;
+    display: flex;
+    justify-content: center;
+    padding: 1rem 1rem 1rem;
+    font-size: 1rem;
+}
+.ma-text{
+    display: flex;
+    justify-content: center;
+    font-size: 0.8rem;
+    color: #cac8c8;
+}
+.cards{
+    background-color: #343D68;
+}
+.card1 img{
+    width: 14rem;
+}
+.card1{
+    padding-left: 3rem;
+}
